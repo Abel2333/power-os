@@ -12,3 +12,5 @@ fonts:
       url: https://github.com/subframe7536/maple-font/releases/download/v7.9/MapleMono-NF-unhinted.zip
     - name: LXGW
       url: https://github.com/lxgw/LxgwWenKai/releases/download/v1.522/lxgw-wenkai-v1.522.tar.gz
+    - name: Libertinus
+      url: https://github.com/alerque/libertinus/releases/download/v7.051/Libertinus-7.051.zip
