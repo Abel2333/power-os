@@ -4,6 +4,7 @@ modules:
   - type: script
     snippets:
       - "curl -fsSL https://download.docker.com/linux/fedora/docker-ce.repo -o /etc/yum.repos.d/docker-ce.repo"
+      - "curl -fsSL https://pkgs.tailscale.com/stable/fedora/tailscale.repo -o /etc/yum.repos.d/tailscale.repo"
       # dae is not in Fedora repos; upstream Dae Universe repo is GPG-signed and tracks upstream releases
       - "curl -fsSL https://daeuniverse.pages.dev/daeuniverse.repo -o /etc/yum.repos.d/daeuniverse.repo"
 
@@ -99,8 +100,9 @@ modules:
         - rclone
         - mpd
 
-        # Proxy
+        # Networking
         - dae
+        - tailscale
     remove:
       packages:
         # Browser
